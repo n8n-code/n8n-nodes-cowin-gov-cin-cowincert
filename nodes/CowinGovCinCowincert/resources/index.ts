@@ -1,0 +1,1 @@
+export { certificateDescription } from './certificate';
